@@ -1,4 +1,9 @@
 export default function CTA() {
+    const handleSubmit = (e) => {
+        e.preventDefault()
+        alert('Gracias por tu mensaje. Nuestro equipo te contactará pronto.')
+    }
+
     return (
         <section id="contact" className="relative w-full py-24 overflow-hidden bg-[#0a0a0a]">
 
@@ -82,6 +87,35 @@ export default function CTA() {
                         >
                             Enviar Email
                         </a>
+                    </div>
+
+                    <div className="w-full max-w-md mt-8 fade-in-up" style={{ transitionDelay: '0.45s' }}>
+                        <p className="font-rajdhani text-xs text-gray-500 mb-4 text-center">O dejanos tu mensaje:</p>
+                        <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+                            <input
+                                type="text"
+                                placeholder="Tu nombre"
+                                required
+                                className="w-full bg-black/50 border border-white/10 px-4 py-3 font-inter text-sm text-white placeholder-gray-500 focus:border-red-600 focus:outline-none transition-colors"
+                            />
+                            <input
+                                type="email"
+                                placeholder="Tu email"
+                                required
+                                className="w-full bg-black/50 border border-white/10 px-4 py-3 font-inter text-sm text-white placeholder-gray-500 focus:border-red-600 focus:outline-none transition-colors"
+                            />
+                            <textarea
+                                placeholder="¿Qué moto te interesa?"
+                                rows={3}
+                                className="w-full bg-black/50 border border-white/10 px-4 py-3 font-inter text-sm text-white placeholder-gray-500 focus:border-red-600 focus:outline-none transition-colors resize-none"
+                            />
+                            <button
+                                type="submit"
+                                className="w-full bg-red-600 hover:bg-red-700 text-white font-orbitron text-sm font-bold py-3 px-6 transition-colors"
+                            >
+                                Enviar Mensaje
+                            </button>
+                        </form>
                     </div>
 
                     <p

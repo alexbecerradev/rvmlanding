@@ -73,13 +73,13 @@ export default function Hero() {
                             style={{ transitionDelay: '0.4s' }}
                         >
                             <a href="#models" className="btn-primary justify-center sm:justify-start w-full sm:w-auto">
-                                <span>Ver Modelos</span>
+                                <span>Ver Línea Completa</span>
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                                     <path d="M5 12h14M12 5l7 7-7 7" />
                                 </svg>
                             </a>
                             <a href="#contact" className="btn-ghost justify-center sm:justify-start w-full sm:w-auto">
-                                Contactar
+                                Cotizar Ahora
                             </a>
                         </div>
 
